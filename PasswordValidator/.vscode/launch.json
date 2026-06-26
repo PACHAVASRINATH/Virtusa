@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run PasswordValidatorGUI",
+            "request": "launch",
+            "mainClass": "PasswordValidatorGUI",
+            "vmArgs": "--module-path \"C:/Users/sriram/Downloads/openjfx-17.0.19_windows-x64_bin-sdk/javafx-sdk-17.0.19/lib\" --add-modules javafx.controls"
+        }
+    ]
+}

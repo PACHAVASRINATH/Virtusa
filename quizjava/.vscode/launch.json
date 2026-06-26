@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MyQuizApplication",
+            "request": "launch",
+            "mainClass": "MyQuizApplication",
+            "projectName": "quizjava_a1072797"
+        },
+        {
+            "type": "java",
+            "name": "Launch Quiz",
+            "request": "launch",
+            "mainClass": "MyQuizApplication",
+            "vmArgs": "--module-path \"C:/Users/sriram/Downloads/openjfx-17.0.19_windows-x64_bin-sdk/javafx-sdk-17.0.19/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}

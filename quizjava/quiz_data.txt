@@ -1,0 +1,5 @@
+Which language is platform independent?;;;C;;;Java;;;Python;;;C++;;;1;;;30
+Which keyword is used for inheritance?;;;implement;;;extends;;;inherits;;;super;;;1;;;30
+ Entry point of Java program?;;;start();;;run();;;main();;;init();;;2;;;30
+Which is NOT primitive?;;;int;;;float;;;String;;;char;;;2;;;30
+JVM stands for?;;;Java Variable Machine;;;Java Virtual Machine;;;Java Verified Machine;;;Java Value Machine;;;1;;;30
